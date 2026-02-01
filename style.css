@@ -1,0 +1,140 @@
+/* VARIABLES: This is where the magic happens */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-bg: #f9f9f9;
+    --main-color: #3498db; /* Default Blue */
+}
+
+/* Dark Mode Variables */
+.dark-mode {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg: #1e1e1e;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+/* Nav & Layout */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: var(--card-bg);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { text-decoration: none; color: var(--text-color); font-weight: bold; }
+
+/* Color Picker */
+.color-picker-container {
+    text-align: center;
+    padding: 10px;
+    background: var(--card-bg);
+    border-bottom: 1px solid #ccc;
+}
+.color-btn {
+    width: 30px; 
+    height: 30px; 
+    border-radius: 50%; 
+    border: 2px solid #fff; 
+    cursor: pointer;
+    margin: 0 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Hero Section with Gradient */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    /* Using a gradient that uses the main color variable! */
+    background: linear-gradient(135deg, var(--card-bg) 0%, var(--main-color) 100%);
+    color: var(--text-color);
+}
+
+.cta-button {
+    background-color: var(--main-color);
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Skills & Progress Bars */
+.container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+.skills-grid { display: flex; gap: 20px; }
+.skill-card {
+    flex: 1;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.skill-card i { font-size: 40px; color: var(--main-color); margin-bottom: 10px; }
+
+.progress-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+.fill {
+    height: 100%;
+    background: var(--main-color);
+}
+
+/* Filter Buttons & Projects */
+.filter-buttons { text-align: center; margin-bottom: 30px; }
+.filter-btn {
+    background: transparent;
+    border: 2px solid var(--main-color);
+    color: var(--text-color);
+    padding: 8px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.filter-btn:hover, .filter-btn.active {
+    background: var(--main-color);
+    color: white;
+}
+
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.project-card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 4px solid var(--main-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.tag {
+    font-size: 0.8rem;
+    background: var(--main-color);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* Form */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: var(--card-bg);
+    border: 1px solid #ccc;
+    color: var(--text-color);
+}

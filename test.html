@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+    </nav>
+
+    <div class="color-picker-container">
+        <p>Pick a theme color:</p>
+        <div class="color-options">
+            <button class="color-btn" style="background: #3498db;" onclick="setThemeColor('#3498db')"></button>
+            <button class="color-btn" style="background: #e74c3c;" onclick="setThemeColor('#e74c3c')"></button>
+            <button class="color-btn" style="background: #2ecc71;" onclick="setThemeColor('#2ecc71')"></button>
+            <button class="color-btn" style="background: #9b59b6;" onclick="setThemeColor('#9b59b6')"></button>
+        </div>
+    </div>
+
+    <header class="hero">
+        <h1 id="greeting">Hi, I'm Zakaria</h1>
+        <p>Computer Science Student | C & Python Developer</p>
+        <a href="#contact" class="cta-button">Contact Me</a>
+    </header>
+
+    <section id="skills" class="container">
+        <h2>My Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>C Programming</h3>
+                <div class="progress-bar"><div class="fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <div class="progress-bar"><div class="fill" style="width: 70%"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-linux"></i>
+                <h3>Linux Ops</h3>
+                <div class="progress-bar"><div class="fill" style="width: 60%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>My Projects</h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+            <button class="filter-btn" onclick="filterProjects('c')">C Lang</button>
+            <button class="filter-btn" onclick="filterProjects('python')">Python</button>
+        </div>
+
+        <div class="project-grid">
+            <div class="project-card" data-category="c">
+                <h3>Bank Terminal</h3>
+                <p>A simulation of an ATM using C pointers and structs.</p>
+                <span class="tag">C Language</span>
+            </div>
+
+            <div class="project-card" data-category="python">
+                <h3>Data Plotter</h3>
+                <p>Using Matplotlib to visualize math functions.</p>
+                <span class="tag">Python</span>
+            </div>
+
+            <div class="project-card" data-category="c">
+                <h3>Stack & Queue Lib</h3>
+                <p>A custom library for data structures.</p>
+                <span class="tag">C Language</span>
+            </div>
+
+            <div class="project-card" data-category="python">
+                <h3>Web Scraper</h3>
+                <p>A script to fetch data from websites.</p>
+                <span class="tag">Python</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Get In Touch</h2>
+        <form id="contact-form">
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="cta-button">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Made by Zakaria - 2026</p>
+    </footer>
+
+    <script src="Java.js"></script>
+</body>
+</html>
